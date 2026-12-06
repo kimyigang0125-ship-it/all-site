@@ -12,8 +12,8 @@ TARGET_EMAIL = "kimyigang0125@gmail.com"
 FORMSPREE_ENDPOINT = "https://formspree.io/f/myejyjvw"
 
 # 이동할 영어 / 역사 사이트 URL 설정 (원하는 주소로 수정 가능)
-ENGLISH_SITE_URL = "https://example.com/english-quiz"
-HISTORY_SITE_URL = "https://example.com/history-quiz"
+ENGLISH_SITE_URL = "https://kimyistudyenglish.streamlit.app/"
+HISTORY_SITE_URL = "https://kimyistudyhistory.streamlit.app/"
 
 DEVICE_OPTIONS = ["PC", "태블릿", "휴대폰", "노트북"]
 
