@@ -61,14 +61,34 @@ def ensure_session_defaults() -> None:
 
 def render_site_selector() -> None:
     """영어 및 역사 사이트로 연결되는 선택 버튼 두 개를 렌더링합니다."""
-    st.caption("이동할 사이트를 선택하세요")
-    st.title("사이트 선택")
+    st.markdown(
+        """
+        <div style="
+            padding: 1.75rem 1.5rem;
+            border-radius: 16px;
+            border: 1px solid rgba(128, 128, 128, 0.25);
+            text-align: center;
+            margin-bottom: 1.25rem;
+        ">
+            <div style="font-size: 0.85rem; font-weight: 700; opacity: 0.75; margin-bottom: 0.4rem;">
+                중학교 2학년 학습 포털
+            </div>
+            <h1 style="margin: 0 0 0.5rem 0; font-size: 2rem; font-weight: 800;">
+                사이트 선택
+            </h1>
+            <p style="margin: 0; font-size: 0.95rem; opacity: 0.8;">
+                이동할 과목 사이트를 선택해 주세요.
+            </p>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
-    col1, col2 = st.columns(2)
+    col1, col2 = st.columns(2, gap="medium")
     with col1:
-        st.link_button("영어", ENGLISH_SITE_URL, use_container_width=True)
+        st.link_button("📘 영어 사이트 이동", ENGLISH_SITE_URL, use_container_width=True)
     with col2:
-        st.link_button("역사", HISTORY_SITE_URL, use_container_width=True)
+        st.link_button("📚 역사 사이트 이동", HISTORY_SITE_URL, use_container_width=True)
 
 
 def render_footer_and_support() -> None:
